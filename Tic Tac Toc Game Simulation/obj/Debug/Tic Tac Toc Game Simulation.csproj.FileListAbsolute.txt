@@ -1,0 +1,8 @@
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\bin\Debug\Tic Tac Toc Game Simulation.exe.config
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\bin\Debug\Tic Tac Toc Game Simulation.exe
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\bin\Debug\Tic Tac Toc Game Simulation.pdb
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\obj\Debug\Tic Tac Toc Game Simulation.csproj.AssemblyReference.cache
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\obj\Debug\Tic Tac Toc Game Simulation.csproj.CoreCompileInputs.cache
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\obj\Debug\Tic Tac Toc Game Simulation.exe
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\obj\Debug\Tic Tac Toc Game Simulation.pdb
+C:\Users\SoftSuave\source\repos\Tic Tac Toc Game Simulation\Tic Tac Toc Game Simulation\obj\Debug\Tic Tac Toc Game Simulation.exe.config
